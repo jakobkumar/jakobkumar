@@ -1,0 +1,98 @@
+/
+  .row.row-cols-1.row-cols-md-3.mb-3.text-center
+    .col
+      .card.mb-4.rounded-3.shadow-sm
+        .card-header.py-3
+          %h6.my-0.fw-normal Coffee meeting
+        .card-body
+          %h3.card-title.pricing-card-title
+            0 DKK
+          
+          %ul.list-unstyled.mt-3.mb-4
+          %button.w-100.btn.btn-lg.btn-primary{ type: "button" } bestil
+    .col
+      .card.mb-4.rounded-3.shadow-sm
+        .card-header.py-3
+          %h6.my-0.fw-normal Fasttrack
+        .card-body
+          %h3.card-title.pricing-card-title
+            5000 DKK
+            
+          %ul.list-unstyled.mt-3.mb-4
+          
+          %button.w-100.btn.btn-lg.btn-primary{ type: "button" } Get started
+    .col
+      .card.mb-4.rounded-3.shadow-sm
+        .card-header.py-3
+          %h6.my-0.fw-normal Project XS
+        .card-body
+          %h3.card-title.pricing-card-title
+            20.000 DKK
+            
+          %ul.list-unstyled.mt-3.mb-4
+        
+          %button.w-100.btn.btn-lg.btn-primary{ type: "button" } Contact us
+		  
+		  
+		  
+	  
+    .col
+      .card.mb-4.rounded-3.shadow-sm
+        .card-header.py-3
+          %h6.my-0.fw-normal Project S
+        .card-body
+          %h3.card-title.pricing-card-title
+            50.000 DKK
+            
+          %ul.list-unstyled.mt-3.mb-4
+          
+          %button.w-100.btn.btn-lg.btn-primary{ type: "button" } Contact us
+		  
+		  
+		  
+	  
+    .col
+      .card.mb-4.rounded-3.shadow-sm
+        .card-header.py-3
+          %h6.my-0.fw-normal Project M
+        .card-body
+          %h3.card-title.pricing-card-title
+            100.000 DKK
+            
+          %ul.list-unstyled.mt-3.mb-4
+            %li 
+          %button.w-100.btn.btn-lg.btn-primary{ type: "button" } Contact us
+		  
+		  
+/		  
+    .col
+      .card.mb-4.rounded-3.shadow-sm
+        .card-header.py-3
+          %h6.my-0.fw-normal Project L
+        .card-body
+          %h3.card-title.pricing-card-title
+            200.000 DKK
+            
+          %ul.list-unstyled.mt-3.mb-4
+            %li 
+          %button.w-100.btn.btn-lg.btn-primary{ type: "button" } Contact us
+		  
+		  
+/		  
+    .col
+      .card.mb-4.rounded-3.shadow-sm
+        .card-header.py-3
+          %h6.my-0.fw-normal Project XL
+        .card-body
+          %h3.card-title.pricing-card-title
+            500.000 DKK
+            
+          %ul.list-unstyled.mt-3.mb-4
+            %li 
+          %button.w-100.btn.btn-lg.btn-primary{ type: "button" } Contact us
+		  
+		  
+		  
+		  		 
+		  
+		

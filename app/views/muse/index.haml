@@ -1,0 +1,136 @@
+-images = (0..8).to_a.map { |i| "image#{i+1}.jpg" }
+
+.line
+
+ 
+  
+.logo
+	=image_tag("logogroup.png")
+	
+.introtext
+	through 5 stages I help companies 
+	Design great digital product experiences that aligns with their strategy
+	
+	=image_tag('/process2.png', :class => 'process')
+	
+	
+	
+
+-#%button.btn.btn-lg.btn-light.d-flex.justify-content-center{
+	type: "button",
+	"data-bs-toggle" => "popover",
+	title: "Popover title",
+	"data-bs-content" => ""
+	}
+	Learn more about my unique approach
+
+	
+	
+	
+.case
+	
+	.block
+		%h2 References and case studies
+		- images.each do |img|
+			.box
+				= image_tag img, alt: "Image #{img.split('/').last}"
+	
+
+	-#%button.btn.btn-lg.btn-light.d-flex.justify-content-center{
+		type: "button",
+		"data-bs-toggle" => "popover",
+		title: "Popover title",
+		"data-bs-content" => ""
+		}
+		More work examples 
+		
+	
+	
+	
+	
+.block
+	%h2 15 years experience with digital <br> design in consumer electronics, <br>interior design, SaaS and more..
+	.profileimage
+		=image_tag('profil.jpg')
+	.textblock
+		I have 15 years of experience in crafting beautiful digital products. design and strategy, working with top startup i.am+ by Will.i.am and industry leader in 3D visualization: KeyShot. 
+		
+		I have worked on numereos products creating visions, design direction, concepts and developer ready prototypes. Ensuring that vast user needs are met while creating design that balances desirebility with feasibility. 
+
+		Using my proven design processes, I can help your company design new products or features. Or find areas in your product and services where you can optimize performance using industry standard design principles. In many cases where consumers are sensible towards aestestics, visual design can make the difference between a costumer choose your product or the competition. I can help create unique and highly desireble product design. In the end you get higher user adoption rates and more loyal costumers which will have an impact on revenue.  
+	
+.block
+	%h2 Transparent pricing
+	.pricing
+		=render 'pricing'
+	%br
+	%p
+		All prices are without VAT. <br/>
+		Pricing per project to ensure high quality output.<br/>
+		Prices valid throughout 2026. <br/>
+		Prices are non binding and may be changed without warning.
+	
+.block
+	%h2 10 reasons to pick me as <br>Digital design consultant
+	.reasons
+		=render 'reasons'
+.block
+	%h2 4 ways AI is creating a strong demand <br/>for human based strategic design   
+	.ai
+		=render 'ai'
+	
+
+	
+.block
+	%h2 Get started option #1
+	.getstarted
+		=render 'getstarted'
+	
+
+
+
+	
+	= mail_to "mail@jakobkumar.com", class: "btn btn-lg.btn-light.d-flex.justify-content-center" do
+		%button.btnreset{
+		type: "button",
+		"data-bs-toggle" => "popover",
+		title: "Popover title",
+		"data-bs-content" => ""
+		}
+		Fasttrack your project
+	
+.block
+	%h2 Get started option #2
+	.getstarted
+		=render 'getstartedfree'
+	
+	
+	
+	= mail_to "mail@jakobkumar.com", class: "btn btn-lg.btn-light.d-flex.justify-content-center" do
+		%button.btnreset{
+		type: "button",
+		"data-bs-toggle" => "popover",
+		title: "Popover title",
+		"data-bs-content" => ""
+		}
+		Ask for a free meeting
+	
+	
+	
+.block
+	%h2 Contact
+	.contact
+		=render 'contact'
+	
+
+
+	
+	= mail_to "mail@jakobkumar.com", class: "btn btn-lg.btn-light.d-flex.justify-content-center" do
+		%button.btnreset{
+		type: "button",
+		"data-bs-toggle" => "popover",
+		title: "Popover title",
+		"data-bs-content" => ""
+		}
+		Send me a message
+		

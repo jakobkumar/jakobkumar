@@ -1,0 +1,2 @@
+class MuseController < ApplicationController
+end

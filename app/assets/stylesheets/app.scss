@@ -1,0 +1,258 @@
+// Custom bootstrap variables must be set or imported *before* bootstrap.
+@import "bootstrap";
+
+/*
+ * This is a manifest file that'll be compiled into application.css.
+ *
+ * With Propshaft, assets are served efficiently without preprocessing steps. You can still include
+ * application-wide styles in this file, but keep in mind that CSS precedence will follow the standard
+ * cascading order, meaning styles declared later in the document or manifest will override earlier ones,
+ * depending on specificity.
+ *
+ * Consider organizing styles into separate files for maintainability.
+ */
+
+
+body{
+
+	padding: 0; 
+	margin: 0;
+	background-color:#DED6C9;
+	font-family: "Avenir Next";	
+	
+	h2{
+		font-size:18px;
+		font-weight:700;	
+		letter-spacing:10px;
+		line-height:30px;
+		text-transform: uppercase;
+	}
+	
+	p{
+		font-size:12px;
+		font-weight:500;	
+		letter-spacing:2px;
+		line-height:20px;
+		text-transform: uppercase;
+	}
+}
+
+
+.line{
+	width:100%;
+	height:10px;
+	background-color:#FD91C3;
+}
+
+.logo{
+	background-color:transparent;
+	width: 400px;
+	margin:0 auto;
+	margin-top:50px;
+	text-align:center;
+	img{
+	width:250px;
+	}
+}
+	
+.introtext{
+	font-weight:600;
+	color:#000;
+	text-transform: uppercase;
+	letter-spacing:40%;
+	line-height:200%;
+	padding-left:10px;
+	padding-right:10px;
+	max-width:650px;
+	margin:0 auto;
+	margin-top:50px;
+	font-size:28px;
+	text-align:center;
+
+}
+
+
+
+
+.process{width:100%;margin-top:-30px;}
+
+.block{
+	width:80%;
+	max-width:800px;
+	min-height:300px;
+	margin:0 auto;
+	margin-top:50px;
+	padding-top:50px;
+	text-align:center;
+	%p{text-transform:none;}
+
+	.profileimage{img{width:70%;}float:left;width:25%;margin-left:8%;}
+	.textblock{width:78%;text-align:left;margin-left:12%;}
+	
+	.box{display: inline-block; vertical-align: top;margin-left:5px;margin-top:10px;
+		img{width:250px;}
+	}
+}
+
+.case{
+	width:100%;
+	min-height:900px;
+	
+	background-color:#E15757;
+}
+
+.howgreat{
+	width:650px;
+	margin:0 auto;
+	margin-top:50px;
+}
+	
+.howunique{
+	width:650px;
+	margin:0 auto;
+	margin-top:50px;
+}
+	
+.iwanttoknow{
+	width:650px;
+	margin:0 auto;
+	margin-top:50px;
+}
+.myapproach{
+	width:650px;
+	margin:0 auto;
+	margin-top:50px;
+
+
+	img{
+		width:650px;
+	}
+}
+
+	
+.btn{	
+	font-weight:600;
+	width: fit-content;
+	font-size:10px;
+	margin: 0 auto;
+	border-radius:50px;
+	padding:2%;
+	padding-left:4%;
+	padding-right:4%;
+	background-color:#286099;
+	color:#fff;
+	text-align: center;	
+	border:0;
+	text-transform: uppercase;
+	letter-spacing:4px;
+	margin-top:50px;
+	
+}	
+.btn:hover{background-color:#F9C2DE;}
+		
+.pricing,.reasons,.ai,.getstarted,.contact{
+	%p{text-align:left;}
+	width:100%;
+	min-height:50px;
+	background-color:rgb(33, 37, 41);
+	border-radius:10px;
+	.table-responsive{border-radius:10px;}
+	%table{
+		background-color:#DED6C9;
+	}
+	.table{
+		
+		th,td{padding:20px;}
+		
+		background-color:#DED6C9;
+		
+		border-radius:10px;
+	}
+	
+}		
+		
+		
+.pricing{}
+.reasons,.ai,.getstarted,.contact{.text-start{font-weight:400;}}
+
+
+.pricing{
+	background-color:#185657;
+	.table-dark{--bs-table-bg:#185657;border:#26654c;}
+	
+}
+
+.reasons{
+	background-color:#3F4359;
+	.table-dark{--bs-table-bg:#3F4359;border:#4d5585;}
+}
+
+
+.ai{
+	background-color:#5C3339;
+	.table-dark{--bs-table-bg:#5C3339;border:#67434a;}
+}
+
+.getstarted{
+	background-color:#395857;
+	.table-dark{--bs-table-bg:#395857;border:#408a72;}
+	
+}
+
+.contact{
+	min-height:100px;
+	
+	background-color:#335889;
+	th{font-weight:400;}
+	.text-start{
+		text-align:center;
+	}
+
+	.table-dark{--bs-table-bg:#335889;border:#526EA1;}
+	
+
+
+}
+
+
+.btnreset{ all: unset;}
+
+
+// media query 
+
+
+@media only screen and (max-width: 600px) {
+	
+	
+	
+	.logo{
+		background-color:transparent;
+		width: 250px;
+		margin:0 auto;
+		margin-top:50px;
+		text-align:center;
+		img{
+		width:250px;
+		}
+	}	
+	
+  .introtext {
+    font-size:18px;
+  }
+  
+  .btn{max-width:80%;
+	  padding:3%;
+  }
+  
+  .case{padding-bottom:50px;}
+  
+  .block{
+	  width:96%;
+	  .textblock{width:90%;text-align:left;margin-left:4%;}
+	  .profileimage{img{width:75%;}float:left;width:60%;margin-left:0;}}
+	  
+
+}
+
+
+
