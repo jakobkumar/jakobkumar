@@ -86,8 +86,8 @@ body{
 	text-align:center;
 	%p{text-transform:none;}
 
-	.profileimage{img{width:90%;float: left;}float:left;width:25%;margin-left:0;}
-	.textblock{width:620px;text-align:left;margin-left:0;}
+	.profileimage{img{width:90%;float: left;}float:left;width:150px;margin-left:0;}
+	.textblock{width:550px;text-align:left;margin-left:0;}
 	
 	.box{display: inline-block; vertical-align: top;margin-left:5px;margin-top:10px;
 		img{width:250px;}
@@ -95,8 +95,8 @@ body{
 }
 
 .profile{
-	width:60%;
-	padding:3%;
+	width:600px;
+	padding:30px;
 	border-radius:10px;
 	background-color:#AAA198;
 	h2{text-align:left;}
