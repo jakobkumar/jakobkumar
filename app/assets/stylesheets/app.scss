@@ -96,6 +96,7 @@ body{
 
 .profile{
 	width:600px;
+	margin:0 auto;
 	padding:30px;
 	border-radius:10px;
 	background-color:#AAA198;
@@ -259,7 +260,11 @@ body{
 	  .textblock{width:320px;text-align:left;margin-left:0;}
 	  .profileimage{img{width:90%;}float:left;width:40%;margin-left:0;}
   
-  
+	  .profile{
+	  	width:370px;
+	  	padding:20px;
+	  	
+	  }
   }
 	  
 
