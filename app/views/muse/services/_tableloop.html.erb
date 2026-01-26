@@ -1,0 +1,54 @@
+<main>
+  <div class="table-responsive">
+    <table class="table text-center table-dark">
+      <tbody>
+        <% items.each_with_index do |item, index| %>
+          <tr>
+            <th scope="row" class="text-start" style="width: 85%;" 
+                data-bs-toggle="collapse" 
+                data-bs-target="<%= "##{item[:title].downcase.gsub(' ', '')}#{index}" %>" 
+                aria-expanded="false" 
+                aria-controls="<%= "#{item[:title].downcase.gsub(' ', '')}#{index}" %>">
+              <%= item[:title] %>
+            </th>
+            <td>
+              <button type="button" class="btn btn-sm btn-outline-light" 
+                      data-bs-toggle="collapse" 
+                      data-bs-target="<%= "##{item[:title].downcase.gsub(' ', '')}#{index}" %>" 
+                      aria-expanded="false" 
+                      aria-controls="<%= "#{item[:title].downcase.gsub(' ', '')}#{index}" %>">
+                <i class="bi bi-chevron-right"></i>
+              </button>
+            </td>
+          </tr>
+          <tr id="<%= "#{item[:title].downcase.gsub(' ', '')}#{index}" %>" class="collapse">
+            <td class="expand" colspan="2">
+              <p><%= item[:text] %></p>
+            </td>
+          </tr>
+        <% end %>
+      </tbody>
+    </table>
+  </div>
+</main>
+
+<style>
+  .bi-chevron-right, .bi-chevron-down {
+    transition: transform 0.25s ease-in-out;
+  }
+  .bi-chevron-down {
+    transform: rotate(90deg);
+  }
+</style>
+
+<script>
+  document.querySelectorAll('[data-bs-toggle="collapse"]').forEach(toggle => {
+    toggle.addEventListener('click', function () {
+      const icon = this.querySelector('i.bi');
+      if (icon) {
+        icon.classList.toggle('bi-chevron-right');
+        icon.classList.toggle('bi-chevron-down');
+      }
+    });
+  });
+</script>

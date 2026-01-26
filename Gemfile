@@ -33,8 +33,8 @@ gem "haml"
 gem 'sprockets-rails', '~> 3.5', '>= 3.5.2'
 gem 'dartsass-sprockets'
 gem 'bootstrap', '~> 5.3.3'
-
-
+gem 'jquery-rails'
+gem 'popper_js'
 
 
 # Reduces boot times through caching; required in config/boot.rb

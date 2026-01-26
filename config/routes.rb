@@ -13,6 +13,9 @@ Rails.application.routes.draw do
   # Defines the root path route ("/")
    root "muse#index"
    
+   get "/services" => "muse#services"
+   
+   
    
    
 end

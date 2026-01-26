@@ -13,6 +13,8 @@
  */
 
 
+
+
 body{
 
 	padding: 0; 
@@ -36,6 +38,7 @@ body{
 		text-transform: uppercase;
 	}
 }
+
 
 
 .line{
@@ -70,6 +73,7 @@ body{
 	text-align:center;
 
 }
+
 
 
 .space40{height:40px;}
@@ -161,7 +165,7 @@ body{
 }	
 .btn:hover{background-color:#F9C2DE;}
 		
-.pricing,.reasons,.ai,.getstarted,.contact{
+.pricing,.reasons,.ai,.getstarted,.contact,.table{
 	%p{text-align:left;}
 	width:100%;
 	min-height:50px;
@@ -184,7 +188,7 @@ body{
 		
 		
 .pricing{}
-.reasons,.ai,.getstarted,.contact{.text-start{font-weight:400;}}
+.reasons,.ai,.getstarted,.contact,.table{.text-start{font-weight:400;}}
 
 
 .pricing{
@@ -268,7 +272,25 @@ body{
 	  	
 	  }
   }
-	  
+	  	  
+
+}
+
+.vision{
+	.btn {
+	  font: inherit;
+	  width: auto;
+	  margin: 0;
+	  border: 1px solid white;
+	  border-radius: 5px;
+	  padding: 10px;
+	  background: none;
+	  color: inherit;
+	  text-align: inherit;
+	  text-transform: none;
+	  letter-spacing: normal;
+	}
+	
 
 }
 
