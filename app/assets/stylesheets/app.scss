@@ -277,8 +277,20 @@ body{
 }
 
 .vision{
+	.text-start{font-weight:600;}
+	
+	p{
+		font-size:16px;
+		font-weight:400;	
+		letter-spacing:1px;
+		line-height:auto;
+		text-transform: none;
+		text-align:left;
+	}
+	
 	.btn {
-	  font: inherit;
+		
+	  font-size:20px;
 	  width: auto;
 	  margin: 0;
 	  border: 1px solid white;
@@ -289,7 +301,19 @@ body{
 	  text-align: inherit;
 	  text-transform: none;
 	  letter-spacing: normal;
+	  
 	}
+	background-color:#395857;
+	.table-dark{--bs-table-bg:#395857;border:#408a72;}
+	.table{
+	font-size:20px;
+	.th{font-weight:400;}
+	
+	
+	}
+	
+		
+	margin-bottom:50px;
 	
 
 }

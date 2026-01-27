@@ -4,7 +4,7 @@
       <tbody>
         <% items.each_with_index do |item, index| %>
           <tr>
-            <th scope="row" class="text-start" style="width: 85%;" 
+            <th scope="row" class="text-start align-middle" style="width: 85%;" 
                 data-bs-toggle="collapse" 
                 data-bs-target="<%= "##{item[:title].downcase.gsub(' ', '')}#{index}" %>" 
                 aria-expanded="false" 
@@ -12,18 +12,22 @@
               <%= item[:title] %>
             </th>
             <td>
+            <% if item[:text].present? %>
               <button type="button" class="btn btn-sm btn-outline-light" 
                       data-bs-toggle="collapse" 
                       data-bs-target="<%= "##{item[:title].downcase.gsub(' ', '')}#{index}" %>" 
                       aria-expanded="false" 
                       aria-controls="<%= "#{item[:title].downcase.gsub(' ', '')}#{index}" %>">
-                <i class="bi bi-chevron-right"></i>
+                      
+                        <i class="bi bi-chevron-right"></i>
+                   
               </button>
+                 <% end %>
             </td>
           </tr>
           <tr id="<%= "#{item[:title].downcase.gsub(' ', '')}#{index}" %>" class="collapse">
             <td class="expand" colspan="2">
-              <p><%= item[:text] %></p>
+              <p><%= item[:text].html_safe %></p>
             </td>
           </tr>
         <% end %>

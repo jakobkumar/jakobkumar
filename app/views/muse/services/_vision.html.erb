@@ -1,33 +1,102 @@
+
+
 <% items = [
   {
-    title: "Design Direction",
-    text: "This showcases my ability to deliver high-quality work rapidly under tight deadlines."
+    title: "Vision sprint",
+    text: "    
+    Vision sprint aligns your SaaS team's scattered product ideas with proven 
+    market demand in just 2-4 weeks delivering a crystal-clear north star that 
+    accelerates decisions and de-risks development. 
+     <br><br>
+    <b>What You'll Get</b><br>
+    -Competitive analysis of 2-4 competitors <br>
+    -2-5 user interviews uncovering real pain points<br>
+
+    -Defined product USP + 'killer feature' hypothesis<br>
+    -1-3 additional concepts<br>
+
+    -20-page vision deck with measurable success metrics (target ARR growth, retention benchmarks)
+ <br><br>
+    <b>Who It's For</b><br>
+    - SaaS founders unsure if their MVP solves a real problem<br>
+
+    - Product leads needing C-level alignment before roadmap<br>
+
+    - VC-backed teams prepping investor pitch materials<br>
+    
+    - UX/UI teams looking for more clarity or collect ideas into few concepts
+"
   },
   {
-    title: "Vision Sprint",
-    text: "My unique approach brings innovative solutions and creative problem-solving to your projects."
-  },
-  {
-    title: "Design Framework",
-    text: "I consistently meet deadlines without compromising on quality or creativity."
-  },
-  {
-    title: "Roadmap Builder",
-    text: "I consistently meet deadlines without compromising on quality or creativity."
-  },
-  {
-    title: "Design Accelerator",
-    text: "I consistently meet deadlines without compromising on quality or creativity."
-  },
-  {
-    title: "Full Innovation Sprint",
-    text: "I consistently meet deadlines without compromising on quality or creativity."
+    title: "Visual Roadmap Builder",
+    text: "
+    Roadmap Builder transforms vague strategies into actionable, visual plans. Aligning teams on milestones, ensuring faster execution and measurable progress.
+    <br><br>
+    <b>What You'll Get</b><br>
+    -3-5 stakeholder interviews to prioritize initiatives and dependencies<br>
+
+    -Defined strategic pillars<br>
+    
+    -Product concepts based on strategy<br>
+
+    -15-25-page visual roadmap deck<br>
+    
+    -Figma links to concepts<br>
+    
+    ​
+    <br><br>
+    <b>Who It's For</b><br>
+    
+   
+
+    - Product leads bridging vision to delivery post-sprint<br>
+    
+    - SaaS founders looking for more clarity<br>
+    - UX/UI teams 
+    "
   },
   {
     title: "Ongoing Advisory",
-    text: "I consistently meet deadlines without compromising on quality or creativity."
-  }
-  
+    text: "Ongoing Advisory keeps your design and SaaS strategies sharp with hands-on expert guidance—delivering continuous alignment, risk mitigation, and growth acceleration through monthly check-ins and on-demand support.
+<br><br>
+<b>What You'll Get</b><br>
+-Monthly 1-2-hour strategy reviews with actionable insights<br>
+-Quarterly competitive scans of competitors.<br>
+-Custom frameworks for pivots, scaling, or team alignment<br>
+-Ongoing Slack/teams/chat/email access <br>
+-Bi-annual 20-page progress reports with KPIs<br>
+
+<br><br>
+<b>Who It's For</b><br>
+-SaaS founders post-vision/roadmap needing sustained execution<br>
+-Product teams tackling evolving markets or investor updates<br>
+-UX/UI teams looking for a strategic partner <br>
+"
+
+  },
+  {
+    title: "Design Direction",
+    text: "Design Direction crafts compelling visual identities and product aesthetics aligning your brand's essence with user needs through research-driven design principles for standout digital experiences.
+<br><br>
+<b>What You'll Get</b><br>
+-Moodboard <br>
+-Defined design pillars (color, typography, components)<br>
+-15-25-page design direction deck with style guides and prototypes<br>
+-Figma document that enables UX/UI and product teams to use the design direction day to day
+
+
+<br><br>
+​
+<b>Who It's For</b><br>
+-Founders looking for a consistent design throughout the product and brand. <br>
+-SaaS/product leads shaping UI/UX post-strategy<br>
+-Agency teams
+"
+  },
+  {
+    title: "Full innovation sprint",
+    text: "A tailored solution."
+  }  
   
 ] %>
 <h2>Vision</h2>
@@ -39,37 +108,92 @@
 
 <% items = [
   {
-    title: "Paths - how could different directions look like",
-    text: "This showcases my ability to deliver high-quality work rapidly under tight deadlines."
+    title: "Investordeck",
+    text: ""
   },
   {
-    title: "Product integrated branding",
-    text: "My unique approach brings innovative solutions and creative problem-solving to your projects."
+    title: "Design accelerator",
+    text: ""
   },
   {
-    title: "Design Framework",
-    text: "I consistently meet deadlines without compromising on quality or creativity."
+    title: "Idea validation",
+    text: ""
   },
   {
-    title: "Roadmap Builder",
-    text: "I consistently meet deadlines without compromising on quality or creativity."
-  },
-  {
-    title: "Design Accelerator",
-    text: "I consistently meet deadlines without compromising on quality or creativity."
-  },
-  {
-    title: "Full Innovation Sprint",
-    text: "I consistently meet deadlines without compromising on quality or creativity."
-  },
-  {
-    title: "Ongoing Advisory",
-    text: "I consistently meet deadlines without compromising on quality or creativity."
+    title: "Design framework",
+    text: ""
   }
+  
+  
   
   
 ] %>
 <h2>Concept</h2>
+<div class="table vision">
+<%= render "muse/services/tableloop", items: items %>
+</div>
+
+
+
+<% items = [
+  {
+    title: "Brand audit according to digital product",
+    text: ""
+  },
+  {
+    title: "Corporate identity & brand guidelines",
+    text: ""
+  },
+  {
+    title: "Product integrated branding",
+    text: ""
+  },
+  {
+    title: "Visual design",
+    text: ""
+  }
+  
+  
+] %>
+<h2>Brand</h2>
+<div class="table vision">
+<%= render "muse/services/tableloop", items: items %>
+</div>
+
+
+<% items = [
+  {
+    title: "UX audit",
+    text: ""
+  },
+  {
+    title: "UI redesign sprint",
+    text: ""
+  },
+  {
+    title: "Flows",
+    text: ""
+  },
+  {
+    title: "Design system",
+    text: ""
+  },
+  {
+    title: "Component design",
+    text: ""
+  },
+  {
+    title: "Standardize UI across product",
+    text: ""
+  },
+  {
+    title: "Full UX/UI overhaul",
+    text: ""
+  }
+  
+  
+] %>
+<h2>Flows & Features</h2>
 <div class="table vision">
 <%= render "muse/services/tableloop", items: items %>
 </div>
