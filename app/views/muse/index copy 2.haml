@@ -1,0 +1,145 @@
+-images = (0..8).to_a.map { |i| "image#{i+1}.jpg" }
+
+
+	
+.introtext
+	through 5 stages I help companies 
+	build great digital product experiences that aligns with their strategy
+	
+	=image_tag('process1.png', :class => 'process', :alt => 'process image')
+	
+	
+	
+
+	= link_to '/services', class: "btn btn-lg.btn-light.d-flex.justify-content-center" do
+		%button.btnreset{
+		type: "button",
+		"data-bs-toggle" => "popover",
+		title: "Popover title",
+		"data-bs-content" => ""
+		}
+		Learn more about my services
+	
+	
+	
+	
+.case
+	
+	.block
+		%h2 References and case studies
+		- images.each do |img|
+			.box
+				= image_tag img, alt: "Image #{img.split('/').last}"
+	
+
+		= mail_to "mail@jakobkumar.com", class: "btn btn-lg.btn-light.d-flex.justify-content-center" do
+			%button.btnreset{
+			type: "button",
+			"data-bs-toggle" => "popover",
+			title: "Popover title",
+			"data-bs-content" => ""
+			}
+			Book a meeting for a personalized <br>portfolio presentation
+		.space40
+
+	
+	
+.block
+	%h2.profi 15 years experience with digital <br>design in consumer electronics, interior design, SaaS and more..
+	.profile
+		.profileimage
+			=image_tag('profil.jpg')
+		.textblock
+			With 15 years of crafting exceptional digital products through design and strategy, I have collaborated with innovative startups like i.am+ by will.i.am, 3D visualization leader KeyShot, and founded a successful Danish interior brand.
+			<br><br>
+			Across numerous products, I've delivered visions, design direction, concepts, and prototypes that address diverse user needs while balancing desirability and feasibility. Using my unique and proven processes, I have developed new products and features, as well as enhanced existing ones.
+			<br><br>
+			Through five stages — Vision, Concept, Brand, Flows, and Features — I help companies shape truly unique and highly desirable digital products.
+		= link_to 'https://www.linkedin.com/in/jakob-kumar/', class: "btn btn-lg.btn-light.d-flex.justify-content-center" do
+			%button.btnreset{
+			type: "button",
+			"data-bs-toggle" => "popover",
+			title: "Popover title",
+			"data-bs-content" => ""
+			}
+			Learn more about me  LinkedIN
+		
+
+
+
+//.block
+//	%h2 Transparent pricing
+//	.pricing
+//		=render 'pricing'
+//	%br
+//	%p
+//		All prices are excluding VAT.<br>
+//		Pricing is determined per project to ensure a high-quality output.<br>
+//		Prices are valid throughout 2026.<br>
+//		Prices are non-binding and may change without notice.
+	
+.block
+	%h2 10 reasons to pick me as <br>Digital design consultant
+	.reasons
+		=render 'reasons'
+.block
+	%h2 4 ways AI is creating a strong demand <br>for human based strategic design   
+	.ai
+		=render 'ai'
+	
+
+	
+.block
+	%h2 Get started option #1
+	.getstarted
+		=render 'getstarted'
+	
+
+
+
+	
+	= mail_to "mail@jakobkumar.com", class: "btn btn-lg.btn-light.d-flex.justify-content-center" do
+		%button.btnreset{
+		type: "button",
+		"data-bs-toggle" => "popover",
+		title: "Popover title",
+		"data-bs-content" => ""
+		}
+		Fasttrack your project
+	
+.block
+	%h2 Get started option #2
+	.getstarted
+		=render 'getstartedfree'
+	
+	
+	
+	= mail_to "mail@jakobkumar.com", class: "btn btn-lg.btn-light.d-flex.justify-content-center" do
+		%button.btnreset{
+		type: "button",
+		"data-bs-toggle" => "popover",
+		title: "Popover title",
+		"data-bs-content" => ""
+		}
+		Ask for a free meeting
+	
+	
+	
+.block
+	%h2 Contact
+	.contact
+		=render 'contact'
+	
+
+
+	
+	= mail_to "mail@jakobkumar.com", class: "btn btn-lg.btn-light.d-flex.justify-content-center" do
+		%button.btnreset{
+		type: "button",
+		"data-bs-toggle" => "popover",
+		title: "Popover title",
+		"data-bs-content" => ""
+		}
+		Send me a message
+		
+.block

@@ -4,7 +4,7 @@
 	
 .introtext
 	through 5 stages I help companies 
-	Design great digital product experiences that aligns with their strategy
+	build great digital product experiences that aligns with their strategy
 	
 	=image_tag('process1.png', :class => 'process', :alt => 'process image')
 	
@@ -67,63 +67,10 @@
 
 
 
-//.block
-//	%h2 Transparent pricing
-//	.pricing
-//		=render 'pricing'
-//	%br
-//	%p
-//		All prices are excluding VAT.<br>
-//		Pricing is determined per project to ensure a high-quality output.<br>
-//		Prices are valid throughout 2026.<br>
-//		Prices are non-binding and may change without notice.
-	
-.block
-	%h2 10 reasons to pick me as <br>Digital design consultant
-	.reasons
-		=render 'reasons'
-.block
-	%h2 4 ways AI is creating a strong demand <br>for human based strategic design   
-	.ai
-		=render 'ai'
-	
-
-	
-.block
-	%h2 Get started option #1
-	.getstarted
-		=render 'getstarted'
-	
 
 
 
-	
-	= mail_to "mail@jakobkumar.com", class: "btn btn-lg.btn-light.d-flex.justify-content-center" do
-		%button.btnreset{
-		type: "button",
-		"data-bs-toggle" => "popover",
-		title: "Popover title",
-		"data-bs-content" => ""
-		}
-		Fasttrack your project
-	
-.block
-	%h2 Get started option #2
-	.getstarted
-		=render 'getstartedfree'
-	
-	
-	
-	= mail_to "mail@jakobkumar.com", class: "btn btn-lg.btn-light.d-flex.justify-content-center" do
-		%button.btnreset{
-		type: "button",
-		"data-bs-toggle" => "popover",
-		title: "Popover title",
-		"data-bs-content" => ""
-		}
-		Ask for a free meeting
-	
-	
+	=render 'book'
 	
 .block
 	%h2 Contact
