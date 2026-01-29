@@ -1,24 +1,31 @@
--images = (0..8).to_a.map { |i| "image#{i+1}.jpg" }
+-images = (0..5).to_a.map { |i| "image#{i+1}.jpg" }
 
 
 	
 .introtext
-	through 5 stages I help companies 
-	build great digital product experiences that aligns with their strategy
+	Become the most 
+	In-demand sass product in your space 
+	%br
+	%br
+	Think big, then small.
 	
 	=image_tag('process1.png', :class => 'process', :alt => 'process image')
 	
 	
 	
 
-	= link_to '/services', class: "btn btn-lg.btn-light.d-flex.justify-content-center" do
-		%button.btnreset{
-		type: "button",
-		"data-bs-toggle" => "popover",
-		title: "Popover title",
-		"data-bs-content" => ""
-		}
-		Learn more about my services
+
+	%h3
+		Through 5 iterative stages I help companies create sticky digital product experiences.
+		
+		It’s a process that has giving me proven results. The reason is that it’s blending 
+		multiple areas into one solution, and drawing on expertise from many 
+		stakeholders.
+		%br
+		%br
+		From complexity comes simplicity.
+
+
 	
 	
 	
@@ -26,7 +33,7 @@
 .case
 	
 	.block
-		%h2 References and case studies
+		%h2 References
 		- images.each do |img|
 			.box
 				= image_tag img, alt: "Image #{img.split('/').last}"
@@ -40,21 +47,22 @@
 			"data-bs-content" => ""
 			}
 			Book a meeting for a personalized <br>portfolio presentation
-		.space40
+	
 
 	
 	
 .block
-	%h2.profi 15 years experience with digital <br>design in consumer electronics, interior design, SaaS and more..
+	%h2.profi Over 15 Years of <br>Digital Product Innovation
 	.profile
 		.profileimage
 			=image_tag('profil.jpg')
 		.textblock
-			With 15 years of crafting exceptional digital products through design and strategy, I have collaborated with innovative startups like i.am+ by will.i.am, 3D visualization leader KeyShot, and founded a successful Danish interior brand.
+			Jakob has helped numerous companies over the past 15 years create digital products in SaaS, web, apps, consumer electronics, and more. He works directly with key stakeholders, including developers.
 			<br><br>
-			Across numerous products, I've delivered visions, design direction, concepts, and prototypes that address diverse user needs while balancing desirability and feasibility. Using my unique and proven processes, I have developed new products and features, as well as enhanced existing ones.
+			His expertise and deep understanding of design and tangible product strategy—coupled with proficiency in business, coding, and marketing—have empowered 
+			him to drive product innovation and growth.
 			<br><br>
-			Through five stages — Vision, Concept, Brand, Flows, and Features — I help companies shape truly unique and highly desirable digital products.
+			Some of the companies Jakob has worked with are industry leaders based in Denmark and the US.
 		= link_to 'https://www.linkedin.com/in/jakob-kumar/', class: "btn btn-lg.btn-light.d-flex.justify-content-center" do
 			%button.btnreset{
 			type: "button",
@@ -66,11 +74,10 @@
 		
 
 
-
-
-
-
-	=render 'book'
+.block
+	%h2 Speak to Jakob - book a meeting
+	.contact
+		=render 'book'
 	
 .block
 	%h2 Contact
