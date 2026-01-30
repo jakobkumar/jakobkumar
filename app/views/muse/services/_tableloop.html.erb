@@ -4,28 +4,22 @@
       <tbody>
         <% items.each_with_index do |item, index| %>
           <tr>
-            <th scope="row" class="text-start align-middle" style="width: 85%;" 
-                data-bs-toggle="collapse" 
-                data-bs-target="<%= "##{item[:title].downcase.gsub(' ', '')}#{index}" %>" 
-                aria-expanded="false" 
-                aria-controls="<%= "#{item[:title].downcase.gsub(' ', '')}#{index}" %>">
+            <th scope="row" class="text-start align-middle" style="width: 85%;">
               <%= item[:title] %>
             </th>
             <td>
             <% if item[:text].present? %>
-              <button type="button" class="btn btn-sm btn-outline-light" 
+              <button type="button" class="btn btn-sm btn-outline-light collapse-toggle" 
                       data-bs-toggle="collapse" 
-                      data-bs-target="<%= "##{item[:title].downcase.gsub(' ', '')}#{index}" %>" 
+                      data-bs-target="#collapse-<%= index %>" 
                       aria-expanded="false" 
-                      aria-controls="<%= "#{item[:title].downcase.gsub(' ', '')}#{index}" %>">
-                      
-                        <i class="bi bi-chevron-right"></i>
-                   
+                      aria-controls="collapse-<%= index %>">
+                <i class="bi bi-chevron-right chevron-icon"></i>
               </button>
-                 <% end %>
+            <% end %>
             </td>
           </tr>
-          <tr id="<%= "#{item[:title].downcase.gsub(' ', '')}#{index}" %>" class="collapse">
+          <tr id="collapse-<%= index %>" class="collapse">
             <td class="expand" colspan="2">
               <p><%= item[:text].html_safe %></p>
             </td>
@@ -37,22 +31,13 @@
 </main>
 
 <style>
-  .bi-chevron-right, .bi-chevron-down {
-    transition: transform 0.25s ease-in-out;
+  .chevron-icon {
+    transition: transform 0.25s ease-in-out !important;
+    display: inline-block;
   }
-  .bi-chevron-down {
-    transform: rotate(90deg);
+  
+  /* Ultra-specific selector - beats Bootstrap button styles */
+  button.collapse-toggle[aria-expanded="true"] .chevron-icon {
+    transform: rotate(90deg) !important;
   }
 </style>
-
-<script>
-  document.querySelectorAll('[data-bs-toggle="collapse"]').forEach(toggle => {
-    toggle.addEventListener('click', function () {
-      const icon = this.querySelector('i.bi');
-      if (icon) {
-        icon.classList.toggle('bi-chevron-right');
-        icon.classList.toggle('bi-chevron-down');
-      }
-    });
-  });
-</script>
