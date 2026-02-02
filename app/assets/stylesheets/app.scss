@@ -287,7 +287,7 @@ body{
 
 }
 
-.vision{
+.vision,.saasareas{
 	.text-start{font-weight:600;}
 	
 	p{
@@ -322,12 +322,13 @@ body{
 	
 	
 	}
-	
-		
 	margin-bottom:50px;
-	
-
 }
 
+.saasareas{
+	background-color:#293759;
+	.table-dark{--bs-table-bg:#213a59;border:#248a7f;}
+	
+}
 
 

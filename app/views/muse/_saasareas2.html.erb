@@ -1,0 +1,55 @@
+
+
+<% items = [
+  {
+    title: "CRM & Sales",
+    text: " "
+  },
+  {
+    title: "Vertical / industry specific",
+    text: " "
+  },
+  {
+    title: "Digital collaboration",
+    text: " "
+  },
+  {
+    title: "Fintech",
+    text: " "
+  }
+
+
+] %>
+
+<main>
+  <div class="table-responsive">
+    <table class="table text-center table-dark">
+      <tbody>
+        <% items.each_with_index do |item, index| %>
+          <tr>
+            <th scope="row" class="text-start align-middle" style="width: 85%;">
+              <%= item[:title] %>
+            </th>
+            <td>
+            <% if item[:text].present? %>
+              <button type="button" class="btn btn-sm btn-outline-light collapse-toggle" 
+                      data-bs-toggle="collapse" 
+                      data-bs-target="#collapse-<%= index %>" 
+                      aria-expanded="false" 
+                      aria-controls="collapse-<%= index %>">
+                <i class="bi bi-chevron-right chevron-icon"></i>
+              </button>
+            <% end %>
+            </td>
+          </tr>
+          <tr id="collapse-<%= index %>" class="collapse">
+            <td class="expand" colspan="2">
+              <p><%= item[:text].html_safe %></p>
+            </td>
+          </tr>
+        <% end %>
+      </tbody>
+    </table>
+  </div>
+</main>
+
