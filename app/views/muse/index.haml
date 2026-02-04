@@ -48,17 +48,28 @@
 			Book a meeting for a personalized <br>portfolio presentation
 	
 
-	
+.block
+	%h2 The problem I am solving
+	.table.saasareas
+		=render 'problem'
+		
+.block
+	%h2 My service
+	.table.saasareas
+		=render 'services'
+
 
 .block
-	%h2 B2B SaaS areas <br><br>Content specific
+	%h2 Who is it for? <br><br>Content specific SaaS
 	.table.saasareas
 		=render 'saasareas'
 	%br
-	%h2 Other
+	%h2 Other SaaS solutions
 	.table.saasareas
 		=render 'saasareas2'
-		
+
+
+
 .block
 	%h2.profi Over 15 years of digital<br> product innovation
 	.profile
@@ -107,3 +118,4 @@
 		}
 		Send me a message
 		
+.block

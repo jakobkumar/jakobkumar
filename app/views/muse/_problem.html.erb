@@ -1,0 +1,64 @@
+
+
+<% items = [
+  {
+    title: "Problem for existing SaaS solutions",
+    text: " 
+	Most SaaS companies build teams optimized for execution. But when products or features fail to deliver as promised, there are often more fundamental problems that require rethinking the entire product or feature. Usually, the capabilities to rethink products don’t exist within product teams — and that’s where I can help.
+	<br><br>
+	
+	From vision and strategy to features and implementation, I help product teams rethink their products while speaking their language — with expertise spanning entrepreneurship, product strategy, design direction, UX/UI, coding, and more.
+"
+  },
+  {
+    title: "Problems for new SaaS solutions",
+    text: "
+	New product or feature ideas often lack validation or a clear link to market opportunities.
+
+<br><br>
+	Assumptions about user needs or business value are not tested early enough, leading to costly pivots later.
+
+<br><br>
+	Leadership teams have competing visions, making it hard to define a unified product direction.
+<br><br>
+
+	From vision and strategy to features and implementation, I help founders and companies invent new products and features that resonate with B2B customers, resulting in sticky digital solutions that succeed. 
+
+"
+  }
+
+
+] %>
+
+<main>
+  <div class="table-responsive">
+    <table class="table text-center table-dark">
+      <tbody>
+        <% items.each_with_index do |item, index| %>
+          <tr>
+            <th scope="row" class="text-start align-middle" style="width: 85%;">
+              <%= item[:title] %>
+            </th>
+            <td>
+            <% if item[:text].present? %>
+              <button type="button" class="btn btn-sm btn-outline-light collapse-toggle" 
+                      data-bs-toggle="collapse" 
+                      data-bs-target="#collapse-<%= index %>" 
+                      aria-expanded="false" 
+                      aria-controls="collapse-<%= index %>">
+                <i class="bi bi-chevron-right chevron-icon"></i>
+              </button>
+            <% end %>
+            </td>
+          </tr>
+          <tr id="collapse-<%= index %>" class="collapse">
+            <td class="expand" colspan="2">
+              <p><%= item[:text].html_safe %></p>
+            </td>
+          </tr>
+        <% end %>
+      </tbody>
+    </table>
+  </div>
+</main>
+
