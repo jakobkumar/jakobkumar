@@ -1,0 +1,92 @@
+
+  
+  
+:ruby
+  phases = [
+    {
+      title: "AI kommer til at overtage al Saas software lige nu",
+      sections: [
+        {
+          question: "Hvad sagde man om e-handel i år 2000? ",
+          points: [
+          
+            "Omkring år 2000 forudsagde anderkendte medier at det ville være slut med fysisk handel. At e-commerce ville overtage al handel.",
+            "Hvad skete der?",
+            "Vi har set at de butikker som ikke havde et stærkt fundament har været nødt til at lukke, mens special butikker med fokus på kvalitet er blomstret. Hver by med respekt for sig selv har idag en cafe med surdejsbrød.",
+            "Ca. 18% af de fysiske butikker flyttede online og gav kunderne en i nogle tilfælde langt bedre oplevelse.Jeg vill",
+            
+            
+            "Det samme kommer til at ske med B2B AI. Vi kommer til at se at nogle af de mange kedelige workflows bliver automatiseret. Hvorfor egentligt ikke?",
+            "Men AI er mere end en commandprompt. Hvordan får du mest ud af AI i dit B2B produkt uden blindt at følge en trend?"
+            
+            
+         
+            
+            
+          ],
+         
+        },
+        {
+          question: "Visuel on demand",
+          points: [
+            "Få adgang til en af de førende designere på månedlig basis",
+            
+          ],
+          
+        },
+        {
+          question: "Concept design",
+          points: [
+            "Koncept til nyt produkt eller feature"
+         
+          ]
+        },
+        {
+          question: "Produkt fokuseret branding",
+          points: [
+            "Branding fokusere på at få kunder ind i butikken og på at skabe troværdighed",
+            "Produkt fokuseret branding"
+          ],
+          critical: "Co-founder uenigheder er dødsårsag for mange startups. Jo tidligere I opnår enighed, jo hurtigere kan I eksekvere."
+        }
+      ]
+    },
+    {
+      title: "3 måder du kan bruge AI i dit B2B produkt",
+      sections: [
+        
+        {
+          question: "Produkt design / UX advisory",
+          points: [
+            "Identificere unikke muligheder for lige præcis din virksomhed",
+            "Feature/produkt differentiering strategi",
+            "Produkt fokuseret brand, skab en nem indgang"
+          ]
+        }
+        
+      ]
+    }
+  ]
+
+
+
+    
+
+
+- phases.each do |phase|
+  .component50
+    %h1{style: "text-align: left;"}= raw phase[:title]
+    
+    - phase[:sections].each do |section|
+      .container3
+        %h5= raw section[:question]
+        
+        - section[:points].each do |point|
+          %p{style: "letter-spacing: 1px;"}= raw "- #{point}"
+        
+        - if section[:critical]
+          %p
+            = raw "<b>Hvorfor det er kritisk:</b> #{section[:critical]}"
+			
+.spacer
+

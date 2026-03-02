@@ -1,0 +1,25 @@
+
+%h1 Book møde
+.block
+	%h2 Klar til at løse dine produktudfordringer? Book gratis konsultation
+	.contact
+		=render 'book'
+
+%h1 Kontakt
+.block
+	%h2 Jakob Kumar
+	%h2 Klostervej, Ry 
+	
+	%h2
+	
+		%span#email
+
+	:javascript
+		const user = "mail";
+		const domain = "jakobkumar.com";
+		document.getElementById("email").innerHTML = '<a href="mailto:' + user + '@' + domain + '">' + user + '@' + domain + '</a>';
+	
+
+.spacer
+
+	

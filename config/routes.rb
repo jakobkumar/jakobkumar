@@ -11,10 +11,19 @@ Rails.application.routes.draw do
   # get "service-worker" => "rails/pwa#service_worker", as: :pwa_service_worker
 
   # Defines the root path route ("/")
-   root "muse#index"
+   root "muse#index2"
    
    get "/services" => "muse#services"
    
+   
+   get "/whatioffer" => "muse#whatioffer"
+   get "/whatiofferproductleaders" => "muse#whatiofferproductleaders"
+   get "/usecases" => "muse#usecases"
+   get "/usecasesproductleaders" => "muse#usecasesproductleaders"
+   get "/aiforb2b" => "muse#aiforb2b"
+   get "/prices" => "muse#prices"
+   get "/bookmeeting" => "muse#bookmeeting"
+
    
    
    

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Header</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    @font-face {
+      font-family: 'Avenir Next';
+      src: local('Avenir Next Regular'), local('AvenirNext-Regular'), local('Avenir Next');
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'Avenir Next';
+      src: local('Avenir Next Medium'), local('AvenirNext-Medium');
+      font-weight: 500;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'Avenir Next';
+      src: local('Avenir Next Demi Bold'), local('AvenirNext-DemiBold');
+      font-weight: 600;
+      font-style: normal;
+    }
+
+    .site-header *,
+    .site-header *::before,
+    .site-header *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    .site-header {
+      background: #d6cfc4 !important;
+      padding: 0 40px;
+      width: 90%;
+      height: 72px;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: visible;
+    }
+
+    .site-header__desktop {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      list-style: none;
+      height: 100%;
+    }
+
+    .site-header__desktop li {
+      display: flex;
+      align-items: center;
+    }
+
+    .site-header__desktop li.site-header__cta {
+      margin-left: auto;
+    }
+
+    .site-header__link {
+      font-family: 'Avenir Next', 'Avenir', 'Nunito', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: #1a1a1a;
+      text-decoration: none;
+      display: inline-block;
+      padding: 8px 14px;
+      margin-right: -0.3em;
+      border: 10px solid transparent;
+      border-radius: 30px;
+      transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+      white-space: nowrap;
+      background: none;
+    }
+
+    .site-header__link:hover {
+      border-color: #c9a8d4;
+      color: #1a1a1a;
+      text-decoration: none;
+    }
+
+    /* ─── Active highlight ─── */
+    .site-header__link.is-active {
+      border-color: #c9a8d4;
+    }
+
+    .site-header__btn {
+      font-family: 'Avenir Next', 'Avenir', 'Nunito', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      background: #1a1a1a;
+      color: #fff;
+      text-decoration: none;
+      border: none;
+      border-radius: 30px;
+      padding: 12px 24px;
+      white-space: nowrap;
+      cursor: pointer;
+      display: inline-block;
+      transition: opacity 0.2s ease;
+    }
+
+    .site-header__btn:hover {
+      opacity: 0.85;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .site-header__toggle {
+      background: none;
+      border: 2px solid #1a1a1a;
+      border-radius: 30px;
+      padding: 6px 12px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .site-header__toggle svg {
+      display: block;
+      width: 22px;
+      height: 22px;
+    }
+
+    .site-header__mobile-bar {
+      display: none;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 12px;
+      width: 100%;
+    }
+
+    .site-header__mobile-nav {
+      display: none;
+      position: absolute;
+      top: 72px;
+      left: 0;
+      right: 0;
+      background-color: #d6cfc4 !important;
+      padding: 8px 20px 16px;
+      z-index: 1000;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.08);
+    }
+
+    .site-header__mobile-nav.is-open {
+      display: block;
+    }
+
+    .site-header__mobile-nav ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .site-header__mobile-nav .site-header__link {
+      font-size: 0.9rem;
+      padding: 10px 14px;
+      margin-right: 0;
+      display: block;
+    }
+
+    .site-header__mobile-nav .site-header__btn {
+      width: 100%;
+      text-align: center;
+      margin-top: 12px;
+      display: block;
+    }
+
+    @media (max-width: 1150px) {
+      .site-header {
+        padding: 0 20px;
+      }
+
+      .site-header__desktop {
+        display: none;
+      }
+
+      .site-header__mobile-bar {
+        display: flex;
+      }
+    }
+  </style>
+</head>
+<body style="background-color: #d6cfc4; margin: 0;">
+
+<header class="site-header" style="background-color: #d6cfc4 !important;">
+
+  <!-- Desktop nav -->
+  <ul class="site-header__desktop">
+    <li><a href="/" class="site-header__link is-active" data-nav>Mød mig</a></li>
+    <li><a href="/whatioffer" class="site-header__link" data-nav>Hvad jeg tilbyder</a></li>
+    <li><a href="/usecases" class="site-header__link" data-nav>Usecases</a></li>
+   <!--   <li><a href="/aiforb2b" class="site-header__link" data-nav>AI for B2B</a></li>-->
+    <li><a href="/prices" class="site-header__link" data-nav>Priser</a></li>
+    <li class="site-header__cta"><a href="/bookmeeting" class="site-header__btn">Book et møde på 30 min</a></li>
+  </ul>
+
+  <!-- Mobile bar + dropdown -->
+  <div class="site-header__mobile-bar" id="mobileBar">
+    <a href="/bookmeeting" class="site-header__btn">Book et møde på 30 min</a>
+    <button class="site-header__toggle" id="navToggle" aria-label="Toggle navigation">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round">
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <line x1="3" y1="12" x2="21" y2="12"/>
+        <line x1="3" y1="18" x2="21" y2="18"/>
+      </svg>
+    </button>
+  </div>
+
+  <nav class="site-header__mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="/" class="site-header__link is-active" data-nav-mobile>Mød mig</a></li>
+      <li><a href="/whatioffer" class="site-header__link" data-nav-mobile>Hvad jeg tilbyder</a></li>
+      <li><a href="/usecases" class="site-header__link" data-nav-mobile>Usecases</a></li>
+     <!-- <li><a href="/aiforb2b" class="site-header__link" data-nav-mobile>AI for B2B</a></li> -->
+      <li><a href="/prices" class="site-header__link" data-nav-mobile>Priser</a></li>
+      <li><a href="/bookmeeting" class="site-header__btn">Book et møde på 30 min</a></li>
+    </ul>
+  </nav>
+
+</header>
+
+<script>
+  // Set active link based on current URL
+  const currentPath = window.location.pathname;
+
+  document.querySelectorAll('[data-nav], [data-nav-mobile]').forEach(link => {
+    link.classList.remove('is-active');
+    if (link.getAttribute('href') === currentPath) {
+      link.classList.add('is-active');
+    }
+  });
+
+  // Hamburger toggle
+  document.getElementById('navToggle').addEventListener('click', function () {
+    document.getElementById('mobileNav').classList.toggle('is-open');
+  });
+</script>
+
+</body>
+</html>

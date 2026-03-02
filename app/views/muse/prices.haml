@@ -1,0 +1,103 @@
+
+
+
+
+  	
+
+  
+  
+:ruby
+  @phases = [
+    {
+      title: "Hvad er min service værd for dig?",
+      sections: [
+        {
+          question: "Cost of delay",
+          points: [
+            "Hvad koster det dig lige at du som lille eller stor virksomhed ikke længere får det ud at dit produkt som du havde forventet?",
+            "Omkostningerne kan betyde at medarbejder lige nu arbejder i den forkerte retning, eller at kunder ikke får det ud af dit produkt som forventet. Eller at du ikke får onboarded så mange brugere som du havde tænkt. ",
+            "Pris i pct. af cost of delay giver det største fokus på resultat, samtidigt med at din investering og dit afkast er tydelig",
+          
+            
+            
+          ],
+         
+        },
+        
+        {
+          question: "Cost of delay - startup",
+          points: [
+            "Hvad koster det dig lige nu at du som startup ikke har en klar plan for dit produkt?",
+            "For startups kan det betyde at de ikke får en investering de har brug for, eller at kunderne ikke onboarder",
+            "Pris i pct. af cost of delay giver det største fokus på resultat, samtidigt med at din investering og dit afkast er tydelig",
+            
+            "I nogle tilfælde er det muligt at lave aftaler som tilgodeser startup økonomi"
+            
+            
+          ],
+         
+        },
+        
+        
+        {
+          question: "Partnerskabsmodel - Delt risiko, delt succes",
+          points: [
+            "Vælg denne model når:",
+            "Du ønsker forudsigelige omkostninger men også vil belønne ekstraordinære resultater",
+            "Projektet kræver løbende indsats over tid",
+            "Du vil have mig mere involveret",
+            "Både hastighed og resultater er vigtige"
+          ],
+          
+          
+          
+        },
+        
+        
+      ]
+    },
+    {
+      title: "Flere måder at prissætte på",
+      sections: [
+        {
+          question: "Projekt pris",
+          points: [
+            "En projektbaseret pris giver dig en mulighed for at arbejde sammen med mig indenfor en fastsat økonomisk ramme.",
+            "I en projekt aftale, er fokus på at udføre konkrete opgaver eller aflevere konkret output",
+            "Projektbaseret pris er en rigtig god måde at komme igang på, og kan f.eks. bruges til en evaluering af dit produkt. Eller konkrete outputs som pitch deck."
+          ],  
+        },
+        {
+          question: "Månedlig retainer",
+          points: [
+            "Har du brug for løbende sparring og adgang til mine services når behovet opstår kan du tegne en månedlig aftale.",
+            "Hjælp på tværs af projekter / afdelinger",
+            "Aftalen kan opsiges med 1 måneds varsel"
+   
+          ],
+         
+        }  
+      ]
+    },
+    
+    {
+      title: "På 2-3 uger",
+      sections: [
+        {
+          question: "Start dit første projekt",
+          points: [
+            link_to("Book et gratis møde på 30 min", "/bookmeeting"),
+            "Planlægning af de første 2-3 uger",
+            "Aftalt resultat og honorering"
+          ]
+        }
+      ]
+    }
+  ]
+
+
+
+    
+
+
+= render "outputarray", phases: @phases

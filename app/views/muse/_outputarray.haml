@@ -1,0 +1,23 @@
+- phases.each do |phase|
+  .component50
+    %h1{style: "text-align: left;margin-left:10px;"}= raw phase[:title]
+
+
+    - phase[:sections].each do |section|
+    
+      .section
+        - if section[:image]
+          .sectionlogo
+            =render section[:image]
+        .container8
+          %h5= raw section[:question]
+          
+          - section[:points].each do |point|
+            %p{style: "letter-spacing: 1px;"}= raw "- #{point}"
+          
+         
+          - if section[:critical]
+            %p
+              = raw "<b>Hvorfor det er kritisk:</b> #{section[:critical]}"
+			
+.spacer

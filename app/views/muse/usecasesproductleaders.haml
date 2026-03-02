@@ -1,0 +1,65 @@
+.button-container{style: "display: flex; gap: 10px;"}
+  %a{href: "/usecases"}
+    %button.toggle-btn{id: "founders-btn", style: "padding: 12px 24px; border-radius: 25px; border: 2px solid black; background: black; color: white; cursor: pointer; font-weight: 500; transition: all 0.3s; outline: none;"}
+      For Founders & CEO's
+  %a{href: "/usecasesproductleaders"}
+    %button.toggle-btn{id: "product-btn", style: "padding: 12px 24px; border-radius: 25px; border: 2px solid black; background: transparent; color: black; cursor: pointer; font-weight: 500; transition: all 0.3s; outline: none;"}
+      For produkt ledere
+
+:javascript
+  document.addEventListener('DOMContentLoaded', function() {
+    const foundersBtn = document.getElementById('founders-btn');
+    const productBtn = document.getElementById('product-btn');
+    const currentPath = window.location.pathname;
+    
+    // Set active state based on current URL
+    if (currentPath === '/usecases') {
+      foundersBtn.style.background = 'black';
+      foundersBtn.style.color = 'white';
+      productBtn.style.background = 'transparent';
+      productBtn.style.color = 'black';
+    } else if (currentPath === '/usecasesproductleaders') {
+      productBtn.style.background = 'black';
+      productBtn.style.color = 'white';
+      foundersBtn.style.background = 'transparent';
+      foundersBtn.style.color = 'black';
+    }
+  });
+
+
+:ruby
+  @phases = [
+    {
+      title: "Produkt teams",
+      sections: [
+        {
+          question: "1. Jeg ønsker bedre roadmap prioritering og stakeholder alignment",
+          points: [
+            "Visualisering af vision",
+            "Gennem visuel produkt strategi skabe alignment mellem stakeholders",
+            "Roadmap prioritering på overordnet niveau iforhold til vision"
+          ]
+        },
+        {
+          question: "2. Jeg ønsker feature differentiering",
+          points: [
+            "Hvad er det største problem virksomheden kan løse for en kunde med virksomhedens komptencer?",
+            "Iterativ process med kundeinvolvering",
+            "Visualisering af vision og første koncept"
+          ]
+        },
+        {
+          question: "3. Jeg ønsker bedre produkt/marked fit med validering",
+          points: [
+            "Hvad er det største problem virksomheden kan løse for en kunde med virksomhedens komptencer?",
+            "Iterativ process med kundeinvolvering",
+            "Kundesegmentering",
+            "Kundeinvolvering og validering"
+          ]
+        }
+      ]
+    }
+  ]
+
+
+= render "outputarray", phases: @phases

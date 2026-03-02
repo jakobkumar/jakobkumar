@@ -1,0 +1,100 @@
+
+
+.button-container{style: "display: flex; gap: 10px;"}
+  %a{href: "/whatioffer"}
+    %button.toggle-btn{id: "founders-btn", style: "padding: 12px 24px; border-radius: 25px; border: 2px solid black; background: black; color: white; cursor: pointer; font-weight: 500; transition: all 0.3s; outline: none;"}
+      For Founders & CEO's
+  %a{href: "/whatiofferproductleaders"}
+    %button.toggle-btn{id: "product-btn", style: "padding: 12px 24px; border-radius: 25px; border: 2px solid black; background: transparent; color: black; cursor: pointer; font-weight: 500; transition: all 0.3s; outline: none;"}
+      For produkt ledere
+
+:javascript
+  document.addEventListener('DOMContentLoaded', function() {
+    const foundersBtn = document.getElementById('founders-btn');
+    const productBtn = document.getElementById('product-btn');
+    const currentPath = window.location.pathname;
+    
+    // Set active state based on current URL
+    if (currentPath === '/whatioffer') {
+      foundersBtn.style.background = 'black';
+      foundersBtn.style.color = 'white';
+      productBtn.style.background = 'transparent';
+      productBtn.style.color = 'black';
+    } else if (currentPath === '/whatiofferproductleaders') {
+      productBtn.style.background = 'black';
+      productBtn.style.color = 'white';
+      foundersBtn.style.background = 'transparent';
+      foundersBtn.style.color = 'black';
+    }
+  });
+
+  	
+
+  
+  
+:ruby
+  @phases = [
+    {
+      title: "Primære Services",
+      sections: [
+        {
+          question: "Visuel Produkt Strategi™",
+          points: [
+            "Visualiser din produktstrategi og skab en platform der forbinder kunde med stakeholders",
+            "Komplet løsning fra kunde problem til feature definition",
+            "Stakeholder involvering igennem 5 faser: vision, koncept, brand, flows og features",
+            "Igennem iterativ problemløsning hjælper jeg med at finde den løsning du som virksomhed får mest ud af",
+            "Validering af løsning med kunde igennem kunde interviews"
+            
+            
+          ],
+          critical: "Produktteams er ofte skabt til at eksekvere. Men når produkt eller feature ikke lever op til forventningerne kræver det ofte en mere dybdegående analyse af problemet. Jeg har som konsulent et unikt kompetencesæt og kan hjælpe med at oversætte kundens problemer til løsninger på et strategisk niveau i samarbejde med alle stakeholders. PM, Sælger, Marketing, UX, DEV mm."
+        },
+        {
+          question: "Visuel on demand",
+          points: [
+            "Få adgang til en af de førende designere på månedlig basis",
+            
+          ],
+          
+        },
+        {
+          question: "Concept design",
+          points: [
+            "Koncept til nyt produkt eller feature"
+         
+          ]
+        },
+        {
+          question: "Produkt fokuseret branding",
+          points: [
+            "Branding fokusere på at få kunder ind i butikken og på at skabe troværdighed",
+            "Produkt fokuseret branding"
+          ],
+          critical: "Co-founder uenigheder er dødsårsag for mange startups. Jo tidligere I opnår enighed, jo hurtigere kan I eksekvere."
+        }
+      ]
+    },
+    {
+      title: "Andre services",
+      sections: [
+        
+        {
+          question: "Produkt design / UX advisory",
+          points: [
+            "Identificere unikke muligheder for lige præcis din virksomhed",
+            "Feature/produkt differentiering strategi",
+            "Produkt fokuseret brand, skab en nem indgang"
+          ]
+        }
+        
+      ]
+    }
+  ]
+
+
+
+    
+
+
+= render "outputarray", phases: @phases

@@ -1,0 +1,117 @@
+-images = (0..5).to_a.map { |i| "image#{i+1}.jpg" }
+
+
+	
+.introtext
+	Become the most in-demand B2B sass product in your space 
+	%br
+	%br
+	Think big, then small
+	
+	=image_tag('process1.png', :class => 'process', :alt => 'process image')
+	
+	
+	
+
+
+	%h3
+		Through 5 iterative stages I help companies create sticky digital product experiences.
+		
+		It’s a process that has giving me proven results. The reason is that it’s blending 
+		multiple areas into one solution, and drawing on expertise from many 
+		stakeholders.
+		%br
+		%br
+		From complexity comes simplicity.
+
+
+	
+	
+	
+	
+.case
+	
+	.block
+		%h2 References
+		- images.each do |img|
+			.box
+				= image_tag img, alt: "Image #{img.split('/').last}"
+	
+
+		= mail_to "mail@jakobkumar.com", class: "btn btn-lg.btn-light.d-flex.justify-content-center" do
+			%button.btnreset{
+			type: "button",
+			"data-bs-toggle" => "popover",
+			title: "Popover title",
+			"data-bs-content" => ""
+			}
+			Book a meeting for a personalized <br>portfolio presentation
+	
+
+.block
+	%h2 The problem I am solving
+	.table.saasareas
+		=render 'problem'
+		
+
+
+.block
+	%h2 Who is it for? <br><br>Content specific SaaS
+	.table.saasareas
+		=render 'saasareas'
+	%br
+	%h2 Other SaaS solutions
+	.table.saasareas
+		=render 'saasareas2'
+
+
+
+.block
+	%h2.profi Over 15 years of digital<br> product innovation
+	.profile
+		.profileimage
+			=image_tag('profil.jpg')
+		.textblock
+			Jakob has helped numerous companies over the past 15 years create digital products in SaaS, web, apps, consumer electronics, and more. He works directly with key stakeholders from founders and leaders to PM, UX and developers.
+			<br><br>
+			His expertise and deep understanding of design and tangible product strategy—coupled with proficiency in business, coding, and marketing—have empowered 
+			him to drive product innovation and growth.
+			<br><br>
+			Some of the companies Jakob has worked with are industry leaders based in Denmark and the US.
+		= link_to 'https://www.linkedin.com/in/jakob-kumar/', class: "btn btn-lg.btn-light.d-flex.justify-content-center" do
+			%button.btnreset{
+			type: "button",
+			"data-bs-toggle" => "popover",
+			title: "Popover title",
+			"data-bs-content" => ""
+			}
+			Learn more about me  LinkedIN
+		
+
+
+.block
+	%h2 Speak to Jakob - book a meeting
+	.contact
+		=render 'book'
+
+.block
+	=render 'muse/services/vision'	
+
+.block
+	%h2 Contact
+	.contact
+		=render 'contact'
+	
+
+
+	
+	= mail_to "mail@jakobkumar.com", class: "btn btn-lg.btn-light.d-flex.justify-content-center" do
+		%button.btnreset{
+		type: "button",
+		"data-bs-toggle" => "popover",
+		title: "Popover title",
+		"data-bs-content" => ""
+		}
+		Send me a message
+		
+.block
