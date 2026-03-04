@@ -1,30 +1,4 @@
-.button-container{style: "display: flex; gap: 10px;"}
-  %a{href: "/usecases"}
-    %button.toggle-btn{id: "founders-btn", style: "padding: 12px 24px; border-radius: 25px; border: 2px solid black; background: black; color: white; cursor: pointer; font-weight: 500; transition: all 0.3s; outline: none;"}
-      For Founders & CEO's
-  %a{href: "/usecasesproductleaders"}
-    %button.toggle-btn{id: "product-btn", style: "padding: 12px 24px; border-radius: 25px; border: 2px solid black; background: transparent; color: black; cursor: pointer; font-weight: 500; transition: all 0.3s; outline: none;"}
-      For produkt ledere
 
-:javascript
-  document.addEventListener('DOMContentLoaded', function() {
-    const foundersBtn = document.getElementById('founders-btn');
-    const productBtn = document.getElementById('product-btn');
-    const currentPath = window.location.pathname;
-    
-    // Set active state based on current URL
-    if (currentPath === '/usecases') {
-      foundersBtn.style.background = 'black';
-      foundersBtn.style.color = 'white';
-      productBtn.style.background = 'transparent';
-      productBtn.style.color = 'black';
-    } else if (currentPath === '/usecasesproductleaders') {
-      productBtn.style.background = 'black';
-      productBtn.style.color = 'white';
-      foundersBtn.style.background = 'transparent';
-      foundersBtn.style.color = 'black';
-    }
-  });
 
 
 :ruby
@@ -33,10 +7,10 @@
       title: "Pre-launch",
       sections: [
         {
-          question: "1. Hvordan de-risker vi idéen før vi investerer tid og penge?",
+          question: "1. Hvordan de-risker vi idéen, før vi investerer tid og penge?",
           points: [
             "Identificere kerneproblem(er) og ideele kunde (ICP)",
-            "Produktide, design, prototype og tidlig test med kernebrugere",
+            "Produktidé, design, prototype og tidlig test med kernebrugere",
             "Validere produktkoncept og market fit"
           ]
         },
@@ -45,58 +19,58 @@
           points: [
             "Visualisere forretningsmodel og værdiskabelse",
             "Skabe overbevisende og unik produktvision samt roadmap",
-            "MVP branding. Skab stor effekt med få brand elementer",
+            "MVP branding. Skab stor effekt med få brandelementer",
             "Design pitch deck med klar produktstrategi",
             "Gratis review af dit pitch deck (se mere under hvad jeg tilbyder)"
           ],
           critical: "Du får én chance for at pitche til den rigtige investor. En uklar produktstrategi dræber op til 80% af pitches i første møde."
         },
         {
-          question: "3. Vi ved ikke hvad vi skal bygge først (MVP)",
+          question: "3. Vi ved ikke, hvad vi skal bygge først (MVP)",
           points: [
-            "Undersøg sammen med din ideele kunde (ICP) det mest værdifulde problem",
-            "Visualisere hvordan visionen ser ud",
+            "Undersøge sammen med din ideelle kunde (ICP) det mest værdifulde problem",
+            "Visualisere, hvordan visionen ser ud",
             "Prioritere features baseret på impact vs. effort",
             "Definere MVP",
-            "Skab produkt roadmap fra MVP"
+            "Skabe produktroadmap fra MVP"
           ],
-          critical: "De fleste startups bygger for meget og lancere for sent. Den rigtige MVP skal teste jeres vigtigste antagelser - ikke være et \"færdigt\" produkt."
+          critical: "De fleste startups bygger for meget og lancerer for sent. Den rigtige MVP skal teste jeres vigtigste antagelser - ikke være et \"færdigt\" produkt."
         },
         {
           question: "4. Vores team er uenige om produktretningen",
           points: [
             "Hvor ligger jeres kompetencer og erfaring?",
-            "Hvad er jeres \"north star\" udfra ovenstående?",
-            "Facilitering af workshops hvor vi snakker vision fremfor detaljer",
+            "Hvad er jeres \"north star\" ud fra ovenstående?",
+            "Facilitering af workshops, hvor vi snakker vision fremfor detaljer",
             "Fælles forståelse af produktstrategi gennem visualisering af vision",
-            "Sæt vision sammen med konkret roadmap for v0,v1,v2 osv."
+            "Sætte vision sammen med konkret roadmap for v0, v1, v2 osv."
           ],
-          critical: "Co-founder uenigheder er dødsårsag for mange startups. Jo tidligere I opnår enighed, jo hurtigere kan I eksekvere."
+          critical: "Co-founder-uenigheder er dødsårsag for mange startups. Jo tidligere I opnår enighed, jo hurtigere kan I eksekvere."
         },
         {
-          question: "5. Vi skal validere om der er et marked for vores løsning",
+          question: "5. Vi skal validere, om der er et marked for vores løsning",
           points: [
-            "Teste om problemet er vigtigt nok for kunden igennem bl.a. kunde interviews",
-            "Identificere hvem der vil betale og hvor meget (ICP)",
-            "Tidlig bruger interviews og feedback loops",
-            "Definere kunde segment",
+            "Teste om problemet er vigtigt nok for kunden gennem bl.a. kundeinterviews",
+            "Identificere hvem der vil betale, og hvor meget (ICP)",
+            "Tidlige brugerinterviews og feedback loops",
+            "Definere kundesegment",
             "Validere problem-løsning fit"
           ],
-          critical: "Mange startups dør fordi der ikke var et reelt behov. At validere tidligt spare måneder eller års spildt udvikling og markedsføring."
+          critical: "Mange startups dør, fordi der ikke var et reelt behov. At validere tidligt sparer måneder eller års spildt udvikling og markedsføring."
         },
         {
-          question: "6. Go-to-Market strategi (GTM) <br>produkt add-on",
+          question: "6. Go-to-Market-strategi (GTM) <br>produkt add-on",
           points: [
-            "Hvordan maksimere du din fortælling igennem dit produkt i denne fase?",
-            "Onboarding / salgspipeline i produktet for helt nye brugere",
-            "Produkt fokuseret branding. Hvad er det vigtigste at fortælle og hvordan?"
+            "Hvordan maksimerer du din fortælling gennem dit produkt i denne fase?",
+            "Onboarding/salgspipeline i produktet for helt nye brugere",
+            "Produktfokuseret branding. Hvad er det vigtigste at fortælle, og hvordan?"
           ],
-          critical: "Brugerne skal kunne forstå dit produkt og den værdi det giver dem med det samme. Ideelt har du fundet en ny niche som løser et problem som ingen andre gør. Her er det vigtigt i detaljer at visualisere hvordan dit produkt løser et problem. Det kalder jeg produkt fokuseret branding."
+          critical: "Brugerne skal kunne forstå dit produkt og den værdi, det giver dem med det samme. Ideelt har du fundet en ny niche, som løser et problem, som ingen andre løser. Her er det vigtigt i detaljer at visualisere, hvordan dit produkt løser et problem. Det kalder jeg produktfokuseret branding."
         }
       ]
     },
     {
-      title: "Growth fase",
+      title: "Growth-fase",
       sections: [
         {
           question: "1. Vi har momentum, men produktet mangler fokus",
@@ -110,26 +84,26 @@
           question: "2. Konkurrenter kopierer vores features - hvordan skiller vi os ud?",
           points: [
             "Identificere unikke muligheder for lige præcis din virksomhed",
-            "Feature/produkt differentiering strategi",
-            "Produkt fokuseret brand, skab en nem indgang"
+            "Feature/produkt differentieringsstrategi",
+            "Produktfokuseret brand: skab en nem indgang"
           ]
         },
         {
           question: "3. Vi får modstridende feedback fra forskellige kundesegmenter",
           points: [
-            "Hvad er visionen og hvem er den ideele kunde (ICP)?",
+            "Hvad er visionen, og hvem er den ideelle kunde (ICP)?",
             "Segmentanalyse og prioritering",
-            "Definere primær vs. sekundær personaer",
-            "Skær feature liste til eller multi-segment produktstrategi"
+            "Definere primær vs. sekundære personas",
+            "Skære featureliste til eller multi-segment produktstrategi"
           ]
         },
         {
           question: "4. Vores churn rate er for høj",
           points: [
-            "User journey mapping og \"pain point\" analyse",
-            "Onboarding optimerings strategi",
-            "Produkt fokuseret branding",
-            "Fastholdelse-fokuseret feature prioritering. Skab en \"hero\" feature"
+            "User journey mapping og \"pain point\"-analyse",
+            "Onboarding-optimeringsstrategi",
+            "Produktfokuseret branding",
+            "Fastholdelse-fokuseret featureprioritering. Skab en \"hero\"-feature"
           ]
         }
       ]
@@ -140,34 +114,34 @@
         {
           question: "1. Vi skal fra et feature til platform",
           points: [
-            "Platform strategi og produkt arkitektur",
-            "Ecosystem og partnerships. Pipeline er vigtigt for B2B kunder",
-            "Migration roadmap. Hvordan undgår du at brugerne skal bruge for meget tid på skift"
+            "Platformstrategi og produktarkitektur",
+            "Ecosystem og partnerships. Pipeline er vigtigt for B2B-kunder",
+            "Migration roadmap. Hvordan undgår du, at brugerne skal bruge for meget tid på skift?"
           ]
         },
         {
-          question: "2. Tech-debt bremser os - hvad skal vi ombygge vs. nyt?",
+          question: "2. Tech debt bremser os - hvad skal vi ombygge vs. nyt?",
           points: [
-            "Produktanalyse, northstar + vision",
-            "ROI analyse på refaktorering",
+            "Produktanalyse, north star + vision",
+            "ROI-analyse på refaktorering",
             "Balanceret roadmap (nye features vs. tech)"
           ]
         },
         {
-          question: "3. Vi ved ikke hvilken vertical/marked vi skal ekspandere til",
+          question: "3. Vi ved ikke, hvilken vertical/marked vi skal ekspandere til",
           points: [
-            "Marked muligheder gennem visuel produkt strategi",
-            "Go-to-market strategi for nye segmenter (Kun produktdel)",
-            "Produktadopterings strategi. (Onboarding, salgs pipeline)"
+            "Markedsmuligheder gennem visuel produktstrategi",
+            "Go-to-market-strategi for nye segmenter (kun produktdel)",
+            "Produktadopteringsstrategi (onboarding, salgspipeline)"
           ]
         },
         {
           question: "4. Vores brand/identity matcher ikke vores produkt længere",
           points: [
-            "Vision / North star",
-            "Brand-produkt alignment strategi",
+            "Vision/North star",
+            "Brand-produkt alignment-strategi",
             "Repositionering og rebranding af produkt",
-            "Visual identitet der afspejler produktværdi"
+            "Visuel identitet, der afspejler produktværdi"
           ]
         }
       ]
@@ -176,29 +150,29 @@
       title: "Fundraising-relateret",
       sections: [
         {
-          question: "1. Seed investering - vi skal have den første investering",
+          question: "1. Seed-investering - vi skal have den første investering",
           points: [
-            "Validering af forretningside med kunder, feedback/design loop",
-            "Identificere hvem der din ideele kunde (ICP)",
-            "Hjælp til at finde skalerbarhed i ideen",
-            "Slide decks der klart og tydeligt viser hvordan din forretningside løser et stort problem"
+            "Validering af forretningsidé med kunder, feedback/design loop",
+            "Identificere hvem din ideelle kunde er (ICP)",
+            "Hjælp til at finde skalerbarhed i idéen",
+            "Slide decks, der klart og tydeligt viser, hvordan din forretningsidé løser et stort problem"
           ]
         },
         {
           question: "2. Vi skal fra seed til series A - hvad skal produktet kunne?",
           points: [
-            "Hjælp til at bevise at forretningsmodellen virker",
-            "Product/market fit ved kunde feedback loop",
-            "Igennem storytelling investor deck der tydeligt viser at forretningsmodellen virker"
+            "Hjælp til at bevise, at forretningsmodellen virker",
+            "Product/market fit ved kundefeedback loop",
+            "Gennem storytelling investor deck, der tydeligt viser, at forretningsmodellen virker"
           ]
         },
         {
           question: "3. Investorer spørger om vores \"moat\"",
           points: [
-            "Afdække hvad der kan gøre løsningen svær at kopiere",
+            "Afdække, hvad der kan gøre løsningen svær at kopiere",
             "Analysere unikke aktiver (data, netværk, tech, brand, processer)",
             "Finde skjulte konkurrencefordele",
-            "Produkt fokuseret brand der skaber kunde loyalitet"
+            "Produktfokuseret brand, der skaber kundeloyalitet"
           ]
         }
       ]
@@ -207,37 +181,29 @@
       title: "Team & eksekvering",
       sections: [
         {
-          question: "1. Vi ansætter vores første UX/ produkt designer - hvad skal de fokusere på?",
+          question: "1. Vi ansætter vores første UX/produktdesigner - hvad skal de fokusere på?",
           points: [
             "Tænk i store linjer, så i detaljer. Min metode til at tænke 5 områder sammen",
-            "Design og produkt udviklings processer der fokusere på at øge virksomhedens indtægt",
-            "Product trio - Design/PM/DEV hvordan arbejder de sammen?",
-            "Jobbeskrivelse og onboarding plan"
+            "Design- og produktudviklingsprocesser, der fokuserer på at øge virksomhedens indtægt",
+            "Produkt trio - Design/PM/DEV hvordan arbejder de sammen?",
+            "Jobbeskrivelse og onboarding-plan"
           ]
         },
         {
-          question: "2. Vi ansætter vores første PM - hvad skal de fokusere på?",
+          question: "2. Engineering og business taler forbi hinanden",
           points: [
-            "Tænk i store linjer, så i detaljer. Min metode til at tænke 5 områder sammen",
-            "Product trio - Design/PM/DEV hvordan arbejder de sammen?",
-            "Jobbeskrivelse og onboarding plan"
-          ]
-        },
-        {
-          question: "3. Engineering og business taler forbi hinanden",
-          points: [
-            "Hvordan visuel produkt strategi kan hjælpe med at inddrage flere stakeholders",
+            "Hvordan visuel produktstrategi kan hjælpe med at inddrage flere stakeholders",
             "Etablere fælles sprog og frameworks for lige præcis jeres stakeholders",
-            "Indrag engineering tidligere i processen gennem visuel produkt strategi",
-            "Fokuser på wins igennem fælles positiv kunde feedbacks"
+            "Inddrage engineering tidligere i processen gennem visuel produktstrategi",
+            "Fokusere på wins gennem fælles positiv kundefeedback"
           ]
         },
         {
-          question: "4. Vi shipper features, men de skaber ikke den forventede værdi",
+          question: "3. Vi shipper features, men de skaber ikke den forventede værdi",
           points: [
-            "Fra kundens synsvinkel. Løser virksomheden et vigtigt problem for kunden?",
-            "Branding. Er brandingen produkt fokuseret og fokusere den på det som kunden drømmer om?",
-            "Trial and error. Baseret på kundeanalyse laves hurtige koncepter på et abstrakt niveau, iterativt gøres koncepterne mere skarpe"
+            "Fra kundens synsvinkel: Løser virksomheden et vigtigt problem for kunden?",
+            "Branding: Er brandingen produktfokuseret, og fokuserer den på det, som kunden drømmer om?",
+            "Trial and error: Baseret på kundeanalyse laves hurtige koncepter på et abstrakt niveau; iterativt gøres koncepterne mere skarpe"
           ]
         }
       ]
