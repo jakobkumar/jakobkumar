@@ -11,8 +11,9 @@ Rails.application.routes.draw do
   # get "service-worker" => "rails/pwa#service_worker", as: :pwa_service_worker
 
   # Defines the root path route ("/")
+  scope "(:locale)", locale: /en|da/ do
    root "muse#index2"
-   
+   end
    get "/services" => "muse#services"
    
    
@@ -25,6 +26,6 @@ Rails.application.routes.draw do
    get "/bookmeeting" => "muse#bookmeeting"
 
    
-   
+  
    
 end

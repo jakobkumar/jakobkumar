@@ -2,10 +2,12 @@
 
 .component100
 		.container1
-				%h1 Tænk i store linjer, så i detaljer.
+				%h1=t('tagline') 
 	
 	
-				%h2 Bliv det mest eftertragtet<br> B2B SaaS produkt i din kategori
+				%h2=raw t('tagline-text')  
+				
+				
 
 		.container1
 				=render "g/forleaders"
