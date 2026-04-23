@@ -12,7 +12,7 @@ Rails.application.routes.draw do
 
   # Defines the root path route ("/")
   scope "(:locale)", locale: /en|da/ do
-   root "muse#index2"
+   root "muse#index3"
    end
    get "/services" => "muse#services"
    
