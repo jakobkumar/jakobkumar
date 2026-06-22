@@ -50,6 +50,8 @@ COPY . .
 # -j 1 disable parallel compilation to avoid a QEMU bug: https://github.com/rails/bootsnap/issues/495
 RUN bundle exec bootsnap precompile -j 1 app/ lib/
 
+#RUN bundle exec rails assets:precompile
+
 # Precompiling assets for production without requiring secret RAILS_MASTER_KEY
 RUN SECRET_KEY_BASE_DUMMY=1 ./bin/rails assets:precompile
 
@@ -76,4 +78,3 @@ EXPOSE 80
 CMD ["./bin/thrust", "./bin/rails", "server"]
 
 
-RUN bundle exec rails assets:precompile
